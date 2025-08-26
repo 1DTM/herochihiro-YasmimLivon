@@ -1,0 +1,93 @@
+
+body {
+  background: linear-gradient(130deg, #628e75 0.66%, #1a4855 83.32%);
+  box-shadow: 26px 24px 90px 0 rgba(31, 26, 51, 0.13);
+  
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 165px;
+    padding-right: 185px;
+    padding-top: 52px;
+}
+
+.logos img{
+    padding-right: 29px;
+}
+
+h1{
+color: #F9F9F9;
+font-family: "Poppins";
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: 0.6px;
+text-transform: uppercase;
+
+}
+
+h2{
+color: #F9F9F9;
+font-family: "Poppins";
+font-size: 68px;
+font-style: normal;
+font-weight: 900;
+line-height: 109%
+}
+
+
+
+.esquerda p{
+color: #F9F9F9;
+font-family: "Poppins";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 180%
+}
+
+.assistir button {
+    background-color: #658E76;
+    color: #F9F9F9;
+    font-family: "Poppins";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 180%;
+    border: transparent;
+    transform: skewX(-20deg);
+
+}
+
+.trailer button {
+    background-color: transparent;
+    color: #F9F9F9;
+    font-family: "Poppins";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 180%;
+    border: #658E76;
+    transform: skewX(-20deg);
+    border-width: 2px;
+
+}
+section{
+    padding-top: 75px;
+    padding-left: 165px;
+    padding-right: 165px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.esquerda{
+    width: 50%;
+}
+
+
+
+
